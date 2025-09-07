@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="keywords" content="IA, HTML, CSS, Javascript">
+        <meta name="description" content="IA Agent for economy rain water">
+        <meta name="author" content="William dos Santos Ferreira">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="./assets/css/style.css">
+        <title>IA</title>
+    </head>
+    <body>
+      <img src="./assets/imgs/ecochuvaia-removebg-preview.png" alt="logo ecoChuvaIA">
+      <form action="">
+          <label for="cidade" class="poppins-regular">&#127968; Cidade:</label>
+          <input type="text" id="cidade" placeholder="Digite a cidade..." />
+          <br><br>
+          <label for="tamanho" class="poppins-regular">&#x2614; Área de captura de água (m²):</label>
+          <input type="number" id="tamanho" placeholder="Ex: 60" min="1" />
+          <br><br>
+          <label for="custo">&#x1F4B5; Custo de água por litro (R$): </label>
+          <input type="number" id="custo" placeholder="Ex: 0.001" step="0.001">
+          <br><br>
+          <button  id="btn" class="poppins-semibold">Perguntar</button>
+
+      </form>
+        <div id="resposta">
+            
+        </div>
+
+        <script src="./assets/js/script.js"></script>
+    </body>
+</html>

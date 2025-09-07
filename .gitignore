@@ -1,0 +1,5 @@
+#ignorar arquivo
+.env
+
+#ignorar pastas
+/node_modules
